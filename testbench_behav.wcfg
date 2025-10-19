@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="testbench_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="testbench" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="100.001 ns"></ZoomEndTime>
+      <Cursor1Time time="85.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="217"></NameColumnWidth>
+      <ValueColumnWidth column_width="105"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="38" />
+   <wvobject fp_name="/testbench/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/PC_Top" type="array">
+      <obj_property name="ElementShortName">PC_Top[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PC_Top[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/RD_Instr" type="array">
+      <obj_property name="ElementShortName">RD_Instr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD_Instr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/RD1_Top" type="array">
+      <obj_property name="ElementShortName">RD1_Top[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD1_Top[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Imm_Ext_Top" type="array">
+      <obj_property name="ElementShortName">Imm_Ext_Top[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Imm_Ext_Top[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/ALUResult" type="array">
+      <obj_property name="ElementShortName">ALUResult[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ALUResult[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/ReadData" type="array">
+      <obj_property name="ElementShortName">ReadData[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ReadData[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/PCPlus4" type="array">
+      <obj_property name="ElementShortName">PCPlus4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PCPlus4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/RD2_Top" type="array">
+      <obj_property name="ElementShortName">RD2_Top[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD2_Top[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/SrcB" type="array">
+      <obj_property name="ElementShortName">SrcB[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SrcB[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Result" type="array">
+      <obj_property name="ElementShortName">Result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Result[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/RegWrite" type="logic">
+      <obj_property name="ElementShortName">RegWrite</obj_property>
+      <obj_property name="ObjectShortName">RegWrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/MemWrite" type="logic">
+      <obj_property name="ElementShortName">MemWrite</obj_property>
+      <obj_property name="ObjectShortName">MemWrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/ALUSrc" type="logic">
+      <obj_property name="ElementShortName">ALUSrc</obj_property>
+      <obj_property name="ObjectShortName">ALUSrc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/ResultSrc" type="logic">
+      <obj_property name="ElementShortName">ResultSrc</obj_property>
+      <obj_property name="ObjectShortName">ResultSrc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/ImmSrc" type="array">
+      <obj_property name="ElementShortName">ImmSrc[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ImmSrc[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/ALUControl_Top" type="array">
+      <obj_property name="ElementShortName">ALUControl_Top[2:0]</obj_property>
+      <obj_property name="ObjectShortName">ALUControl_Top[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/WE3" type="logic">
+      <obj_property name="ElementShortName">WE3</obj_property>
+      <obj_property name="ObjectShortName">WE3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/A1" type="array">
+      <obj_property name="ElementShortName">A1[4:0]</obj_property>
+      <obj_property name="ObjectShortName">A1[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/A2" type="array">
+      <obj_property name="ElementShortName">A2[4:0]</obj_property>
+      <obj_property name="ObjectShortName">A2[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/A3" type="array">
+      <obj_property name="ElementShortName">A3[4:0]</obj_property>
+      <obj_property name="ObjectShortName">A3[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/WD3" type="array">
+      <obj_property name="ElementShortName">WD3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WD3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/RD1" type="array">
+      <obj_property name="ElementShortName">RD1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/RD2" type="array">
+      <obj_property name="ElementShortName">RD2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/Register" type="array">
+      <obj_property name="ElementShortName">Register[31:0][31:0]</obj_property>
+      <obj_property name="ObjectShortName">Register[31:0][31:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Register_File/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Data_Memory/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Data_Memory/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Data_Memory/WE" type="logic">
+      <obj_property name="ElementShortName">WE</obj_property>
+      <obj_property name="ObjectShortName">WE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Data_Memory/A" type="array">
+      <obj_property name="ElementShortName">A[31:0]</obj_property>
+      <obj_property name="ObjectShortName">A[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Data_Memory/WD" type="array">
+      <obj_property name="ElementShortName">WD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Data_Memory/RD" type="array">
+      <obj_property name="ElementShortName">RD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/Single_Cycle_Top/Data_Memory/mem" type="array">
+      <obj_property name="ElementShortName">mem[1023:0][31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem[1023:0][31:0]</obj_property>
+   </wvobject>
+</wave_config>
